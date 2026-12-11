@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 11, 2026, 10:42 AM)
+
+Structured the map data layout using `data/Maps.txt` as an index linked to individual room `.txt` files (starting with `front-porch.txt`), and updated `Location` and `Player` accordingly.
+
 ### Chen Zhi Lin (Dec 11, 2026, 9:50 AM)
 
 Reviewed the final project requirements and confirmed `raylib` / a graphic UI isn't needed for the text-based adventure, so I removed `raylib`, `graphicUI`, and `drawtextbox` from the project and `CMakeLists.txt` to keep the codebase focused on the terminal experience.
