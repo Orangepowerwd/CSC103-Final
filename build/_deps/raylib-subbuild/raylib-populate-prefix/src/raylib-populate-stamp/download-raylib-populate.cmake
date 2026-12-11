@@ -1,7 +1,7 @@
 # Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
-# file LICENSE.rst or https://cmake.org/licensing for details.
+# file Copyright.txt or https://cmake.org/licensing for details.
 
-cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
+cmake_minimum_required(VERSION 3.5)
 
 function(check_file_hash has_hash hash_is_good)
   if("${has_hash}" STREQUAL "")
@@ -21,15 +21,15 @@ function(check_file_hash has_hash hash_is_good)
 
   set("${has_hash}" TRUE PARENT_SCOPE)
 
-  message(VERBOSE "verifying file...
-       file='/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'")
+  message(STATUS "verifying file...
+       file='/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'")
 
-  file("" "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz" actual_value)
+  file("" "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz" actual_value)
 
   if(NOT "${actual_value}" STREQUAL "")
     set("${hash_is_good}" FALSE PARENT_SCOPE)
-    message(VERBOSE " hash of
-    /Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz
+    message(STATUS " hash of
+    /workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz
   does not match expected value
     expected: ''
       actual: '${actual_value}'")
@@ -44,7 +44,7 @@ function(sleep_before_download attempt)
   endif()
 
   if(attempt EQUAL 1)
-    message(VERBOSE "Retrying...")
+    message(STATUS "Retrying...")
     return()
   endif()
 
@@ -66,52 +66,59 @@ function(sleep_before_download attempt)
     set(sleep_seconds 1200)
   endif()
 
-  message(VERBOSE "Retry after ${sleep_seconds} seconds (attempt #${attempt}) ...")
+  message(STATUS "Retry after ${sleep_seconds} seconds (attempt #${attempt}) ...")
 
   execute_process(COMMAND "${CMAKE_COMMAND}" -E sleep "${sleep_seconds}")
 endfunction()
 
-if(EXISTS "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
+if("/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz" STREQUAL "")
+  message(FATAL_ERROR "LOCAL can't be empty")
+endif()
+
+if("https://github.com/raysan5/raylib/archive/refs/tags/5.5.tar.gz" STREQUAL "")
+  message(FATAL_ERROR "REMOTE can't be empty")
+endif()
+
+if(EXISTS "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
   check_file_hash(has_hash hash_is_good)
   if(has_hash)
     if(hash_is_good)
-      message(VERBOSE "File already exists and hash match (skip download):
-  file='/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
+      message(STATUS "File already exists and hash match (skip download):
+  file='/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
   =''"
       )
       return()
     else()
-      message(VERBOSE "File already exists but hash mismatch. Removing...")
-      file(REMOVE "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
+      message(STATUS "File already exists but hash mismatch. Removing...")
+      file(REMOVE "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
     endif()
   else()
-    message(VERBOSE "File already exists but no hash specified (use URL_HASH):
-  file='/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
+    message(STATUS "File already exists but no hash specified (use URL_HASH):
+  file='/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
 Old file will be removed and new file downloaded from URL."
     )
-    file(REMOVE "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
+    file(REMOVE "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
   endif()
 endif()
 
 set(retry_number 5)
 
-message(VERBOSE "Downloading...
-   dst='/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
+message(STATUS "Downloading...
+   dst='/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz'
    timeout='none'
    inactivity timeout='none'"
 )
-set(download_retry_codes 7 6 8 15 28 35)
+set(download_retry_codes 7 6 8 15 28)
 set(skip_url_list)
 set(status_code)
 foreach(i RANGE ${retry_number})
   if(status_code IN_LIST download_retry_codes)
     sleep_before_download(${i})
   endif()
-  foreach(url IN ITEMS [====[https://github.com/raysan5/raylib/archive/refs/tags/5.5.tar.gz]====])
+  foreach(url https://github.com/raysan5/raylib/archive/refs/tags/5.5.tar.gz)
     if(NOT url IN_LIST skip_url_list)
-      message(VERBOSE "Using src='${url}'")
+      message(STATUS "Using src='${url}'")
 
-      
       
       
       
@@ -119,7 +126,7 @@ foreach(i RANGE ${retry_number})
 
       file(
         DOWNLOAD
-        "${url}" "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz"
+        "${url}" "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz"
         SHOW_PROGRESS
         # no TIMEOUT
         # no INACTIVITY_TIMEOUT
@@ -135,10 +142,10 @@ foreach(i RANGE ${retry_number})
       if(status_code EQUAL 0)
         check_file_hash(has_hash hash_is_good)
         if(has_hash AND NOT hash_is_good)
-          message(VERBOSE "Hash mismatch, removing...")
-          file(REMOVE "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
+          message(STATUS "Hash mismatch, removing...")
+          file(REMOVE "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/5.5.tar.gz")
         else()
-          message(VERBOSE "Downloading... done")
+          message(STATUS "Downloading... done")
           return()
         endif()
       else()

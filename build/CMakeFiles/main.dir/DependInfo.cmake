@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/chen/Documents/GitHub/CSC103-Final/drawtextbox.cpp" "CMakeFiles/main.dir/drawtextbox.cpp.o" "gcc" "CMakeFiles/main.dir/drawtextbox.cpp.o.d"
-  "/Users/chen/Documents/GitHub/CSC103-Final/main.cpp" "CMakeFiles/main.dir/main.cpp.o" "gcc" "CMakeFiles/main.dir/main.cpp.o.d"
-  "/Users/chen/Documents/GitHub/CSC103-Final/player.cpp" "CMakeFiles/main.dir/player.cpp.o" "gcc" "CMakeFiles/main.dir/player.cpp.o.d"
+  "/workspaces/CSC103-Final/drawtextbox.cpp" "CMakeFiles/main.dir/drawtextbox.cpp.o" "gcc" "CMakeFiles/main.dir/drawtextbox.cpp.o.d"
+  "/workspaces/CSC103-Final/main.cpp" "CMakeFiles/main.dir/main.cpp.o" "gcc" "CMakeFiles/main.dir/main.cpp.o.d"
+  "/workspaces/CSC103-Final/player.cpp" "CMakeFiles/main.dir/player.cpp.o" "gcc" "CMakeFiles/main.dir/player.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

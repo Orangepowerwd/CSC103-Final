@@ -1,27 +1,22 @@
 # Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
-# file LICENSE.rst or https://cmake.org/licensing for details.
+# file Copyright.txt or https://cmake.org/licensing for details.
 
-cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
+cmake_minimum_required(VERSION 3.5)
 
-# If CMAKE_DISABLE_SOURCE_CHANGES is set to true and the source directory is an
-# existing directory in our source tree, calling file(MAKE_DIRECTORY) on it
-# would cause a fatal error, even though it would be a no-op.
-if(NOT EXISTS "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src")
-  file(MAKE_DIRECTORY "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src")
-endif()
 file(MAKE_DIRECTORY
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-build"
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix"
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp"
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp"
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src"
-  "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp"
+  "/workspaces/CSC103-Final/build/_deps/raylib-src"
+  "/workspaces/CSC103-Final/build/_deps/raylib-build"
+  "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix"
+  "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp"
+  "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp"
+  "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src"
+  "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/workspaces/CSC103-Final/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp${cfgdir}") # cfgdir has leading slash
 endif()
