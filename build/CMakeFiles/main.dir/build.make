@@ -117,11 +117,116 @@ CMakeFiles/main.dir/player.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/player.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/player.cpp -o CMakeFiles/main.dir/player.cpp.s
 
+CMakeFiles/main.dir/location.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/location.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/location.cpp
+CMakeFiles/main.dir/location.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/location.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/location.cpp.o -MF CMakeFiles/main.dir/location.cpp.o.d -o CMakeFiles/main.dir/location.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/location.cpp
+
+CMakeFiles/main.dir/location.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/location.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/location.cpp > CMakeFiles/main.dir/location.cpp.i
+
+CMakeFiles/main.dir/location.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/location.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/location.cpp -o CMakeFiles/main.dir/location.cpp.s
+
+CMakeFiles/main.dir/gameEngine.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/gameEngine.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp
+CMakeFiles/main.dir/gameEngine.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/main.dir/gameEngine.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/gameEngine.cpp.o -MF CMakeFiles/main.dir/gameEngine.cpp.o.d -o CMakeFiles/main.dir/gameEngine.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp
+
+CMakeFiles/main.dir/gameEngine.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/gameEngine.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp > CMakeFiles/main.dir/gameEngine.cpp.i
+
+CMakeFiles/main.dir/gameEngine.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/gameEngine.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp -o CMakeFiles/main.dir/gameEngine.cpp.s
+
+CMakeFiles/main.dir/textUI.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/textUI.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp
+CMakeFiles/main.dir/textUI.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/main.dir/textUI.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/textUI.cpp.o -MF CMakeFiles/main.dir/textUI.cpp.o.d -o CMakeFiles/main.dir/textUI.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp
+
+CMakeFiles/main.dir/textUI.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/textUI.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp > CMakeFiles/main.dir/textUI.cpp.i
+
+CMakeFiles/main.dir/textUI.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/textUI.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp -o CMakeFiles/main.dir/textUI.cpp.s
+
+CMakeFiles/main.dir/graphicUI.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/graphicUI.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp
+CMakeFiles/main.dir/graphicUI.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/main.dir/graphicUI.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/graphicUI.cpp.o -MF CMakeFiles/main.dir/graphicUI.cpp.o.d -o CMakeFiles/main.dir/graphicUI.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp
+
+CMakeFiles/main.dir/graphicUI.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/graphicUI.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp > CMakeFiles/main.dir/graphicUI.cpp.i
+
+CMakeFiles/main.dir/graphicUI.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/graphicUI.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp -o CMakeFiles/main.dir/graphicUI.cpp.s
+
+CMakeFiles/main.dir/integrity.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/integrity.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp
+CMakeFiles/main.dir/integrity.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/main.dir/integrity.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/integrity.cpp.o -MF CMakeFiles/main.dir/integrity.cpp.o.d -o CMakeFiles/main.dir/integrity.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp
+
+CMakeFiles/main.dir/integrity.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/integrity.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp > CMakeFiles/main.dir/integrity.cpp.i
+
+CMakeFiles/main.dir/integrity.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/integrity.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp -o CMakeFiles/main.dir/integrity.cpp.s
+
+CMakeFiles/main.dir/saveIntegrity.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/saveIntegrity.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp
+CMakeFiles/main.dir/saveIntegrity.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/main.dir/saveIntegrity.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/saveIntegrity.cpp.o -MF CMakeFiles/main.dir/saveIntegrity.cpp.o.d -o CMakeFiles/main.dir/saveIntegrity.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp
+
+CMakeFiles/main.dir/saveIntegrity.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/saveIntegrity.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp > CMakeFiles/main.dir/saveIntegrity.cpp.i
+
+CMakeFiles/main.dir/saveIntegrity.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/saveIntegrity.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp -o CMakeFiles/main.dir/saveIntegrity.cpp.s
+
+CMakeFiles/main.dir/savepoint.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/savepoint.cpp.o: /Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp
+CMakeFiles/main.dir/savepoint.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/main.dir/savepoint.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/savepoint.cpp.o -MF CMakeFiles/main.dir/savepoint.cpp.o.d -o CMakeFiles/main.dir/savepoint.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp
+
+CMakeFiles/main.dir/savepoint.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/savepoint.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp > CMakeFiles/main.dir/savepoint.cpp.i
+
+CMakeFiles/main.dir/savepoint.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/savepoint.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp -o CMakeFiles/main.dir/savepoint.cpp.s
+
 # Object files for target main
 main_OBJECTS = \
 "CMakeFiles/main.dir/main.cpp.o" \
 "CMakeFiles/main.dir/drawtextbox.cpp.o" \
-"CMakeFiles/main.dir/player.cpp.o"
+"CMakeFiles/main.dir/player.cpp.o" \
+"CMakeFiles/main.dir/location.cpp.o" \
+"CMakeFiles/main.dir/gameEngine.cpp.o" \
+"CMakeFiles/main.dir/textUI.cpp.o" \
+"CMakeFiles/main.dir/graphicUI.cpp.o" \
+"CMakeFiles/main.dir/integrity.cpp.o" \
+"CMakeFiles/main.dir/saveIntegrity.cpp.o" \
+"CMakeFiles/main.dir/savepoint.cpp.o"
 
 # External object files for target main
 main_EXTERNAL_OBJECTS =
@@ -129,10 +234,17 @@ main_EXTERNAL_OBJECTS =
 main: CMakeFiles/main.dir/main.cpp.o
 main: CMakeFiles/main.dir/drawtextbox.cpp.o
 main: CMakeFiles/main.dir/player.cpp.o
+main: CMakeFiles/main.dir/location.cpp.o
+main: CMakeFiles/main.dir/gameEngine.cpp.o
+main: CMakeFiles/main.dir/textUI.cpp.o
+main: CMakeFiles/main.dir/graphicUI.cpp.o
+main: CMakeFiles/main.dir/integrity.cpp.o
+main: CMakeFiles/main.dir/saveIntegrity.cpp.o
+main: CMakeFiles/main.dir/savepoint.cpp.o
 main: CMakeFiles/main.dir/build.make
 main: _deps/raylib-build/raylib/libraylib.a
 main: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/chen/Documents/GitHub/CSC103-Final/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable main"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/main.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

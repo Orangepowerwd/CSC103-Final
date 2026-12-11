@@ -18,6 +18,12 @@ add_executable(main
     main.cpp
     drawtextbox.cpp
     player.cpp
-
+    location.cpp
+    gameEngine.cpp
+    textUI.cpp
+    graphicUI.cpp
+    integrity.cpp
+    saveIntegrity.cpp
+    savepoint.cpp
 )
 target_link_libraries(main PRIVATE raylib)

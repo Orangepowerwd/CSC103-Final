@@ -18,6 +18,48 @@
   "output": "CMakeFiles/main.dir/player.cpp.o"
 },
 {
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/location.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/location.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/location.cpp",
+  "output": "CMakeFiles/main.dir/location.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/gameEngine.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/gameEngine.cpp",
+  "output": "CMakeFiles/main.dir/gameEngine.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/textUI.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/textUI.cpp",
+  "output": "CMakeFiles/main.dir/textUI.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/graphicUI.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/graphicUI.cpp",
+  "output": "CMakeFiles/main.dir/graphicUI.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/integrity.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/integrity.cpp",
+  "output": "CMakeFiles/main.dir/integrity.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/saveIntegrity.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/saveIntegrity.cpp",
+  "output": "CMakeFiles/main.dir/saveIntegrity.cpp.o"
+},
+{
+  "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -std=gnu++17 -arch arm64 -o CMakeFiles/main.dir/savepoint.cpp.o -c /Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp",
+  "file": "/Users/chen/Documents/GitHub/CSC103-Final/savepoint.cpp",
+  "output": "CMakeFiles/main.dir/savepoint.cpp.o"
+},
+{
   "directory": "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-build/raylib",
   "command": "/usr/bin/cc -DGL_SILENCE_DEPRECATION -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -I/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -isystem /Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/external/glfw/include -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -std=gnu99 -arch arm64 -o CMakeFiles/raylib.dir/raudio.c.o -c /Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/raudio.c",
   "file": "/Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/raudio.c",

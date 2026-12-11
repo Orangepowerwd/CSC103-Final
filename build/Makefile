@@ -289,6 +289,102 @@ drawtextbox.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/drawtextbox.cpp.s
 .PHONY : drawtextbox.cpp.s
 
+gameEngine.o: gameEngine.cpp.o
+.PHONY : gameEngine.o
+
+# target to build an object file
+gameEngine.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/gameEngine.cpp.o
+.PHONY : gameEngine.cpp.o
+
+gameEngine.i: gameEngine.cpp.i
+.PHONY : gameEngine.i
+
+# target to preprocess a source file
+gameEngine.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/gameEngine.cpp.i
+.PHONY : gameEngine.cpp.i
+
+gameEngine.s: gameEngine.cpp.s
+.PHONY : gameEngine.s
+
+# target to generate assembly for a file
+gameEngine.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/gameEngine.cpp.s
+.PHONY : gameEngine.cpp.s
+
+graphicUI.o: graphicUI.cpp.o
+.PHONY : graphicUI.o
+
+# target to build an object file
+graphicUI.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/graphicUI.cpp.o
+.PHONY : graphicUI.cpp.o
+
+graphicUI.i: graphicUI.cpp.i
+.PHONY : graphicUI.i
+
+# target to preprocess a source file
+graphicUI.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/graphicUI.cpp.i
+.PHONY : graphicUI.cpp.i
+
+graphicUI.s: graphicUI.cpp.s
+.PHONY : graphicUI.s
+
+# target to generate assembly for a file
+graphicUI.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/graphicUI.cpp.s
+.PHONY : graphicUI.cpp.s
+
+integrity.o: integrity.cpp.o
+.PHONY : integrity.o
+
+# target to build an object file
+integrity.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/integrity.cpp.o
+.PHONY : integrity.cpp.o
+
+integrity.i: integrity.cpp.i
+.PHONY : integrity.i
+
+# target to preprocess a source file
+integrity.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/integrity.cpp.i
+.PHONY : integrity.cpp.i
+
+integrity.s: integrity.cpp.s
+.PHONY : integrity.s
+
+# target to generate assembly for a file
+integrity.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/integrity.cpp.s
+.PHONY : integrity.cpp.s
+
+location.o: location.cpp.o
+.PHONY : location.o
+
+# target to build an object file
+location.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/location.cpp.o
+.PHONY : location.cpp.o
+
+location.i: location.cpp.i
+.PHONY : location.i
+
+# target to preprocess a source file
+location.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/location.cpp.i
+.PHONY : location.cpp.i
+
+location.s: location.cpp.s
+.PHONY : location.s
+
+# target to generate assembly for a file
+location.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/location.cpp.s
+.PHONY : location.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -337,6 +433,78 @@ player.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/player.cpp.s
 .PHONY : player.cpp.s
 
+saveIntegrity.o: saveIntegrity.cpp.o
+.PHONY : saveIntegrity.o
+
+# target to build an object file
+saveIntegrity.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/saveIntegrity.cpp.o
+.PHONY : saveIntegrity.cpp.o
+
+saveIntegrity.i: saveIntegrity.cpp.i
+.PHONY : saveIntegrity.i
+
+# target to preprocess a source file
+saveIntegrity.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/saveIntegrity.cpp.i
+.PHONY : saveIntegrity.cpp.i
+
+saveIntegrity.s: saveIntegrity.cpp.s
+.PHONY : saveIntegrity.s
+
+# target to generate assembly for a file
+saveIntegrity.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/saveIntegrity.cpp.s
+.PHONY : saveIntegrity.cpp.s
+
+savepoint.o: savepoint.cpp.o
+.PHONY : savepoint.o
+
+# target to build an object file
+savepoint.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/savepoint.cpp.o
+.PHONY : savepoint.cpp.o
+
+savepoint.i: savepoint.cpp.i
+.PHONY : savepoint.i
+
+# target to preprocess a source file
+savepoint.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/savepoint.cpp.i
+.PHONY : savepoint.cpp.i
+
+savepoint.s: savepoint.cpp.s
+.PHONY : savepoint.s
+
+# target to generate assembly for a file
+savepoint.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/savepoint.cpp.s
+.PHONY : savepoint.cpp.s
+
+textUI.o: textUI.cpp.o
+.PHONY : textUI.o
+
+# target to build an object file
+textUI.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/textUI.cpp.o
+.PHONY : textUI.cpp.o
+
+textUI.i: textUI.cpp.i
+.PHONY : textUI.i
+
+# target to preprocess a source file
+textUI.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/textUI.cpp.i
+.PHONY : textUI.cpp.i
+
+textUI.s: textUI.cpp.s
+.PHONY : textUI.s
+
+# target to generate assembly for a file
+textUI.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/textUI.cpp.s
+.PHONY : textUI.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -359,12 +527,33 @@ help:
 	@echo "... drawtextbox.o"
 	@echo "... drawtextbox.i"
 	@echo "... drawtextbox.s"
+	@echo "... gameEngine.o"
+	@echo "... gameEngine.i"
+	@echo "... gameEngine.s"
+	@echo "... graphicUI.o"
+	@echo "... graphicUI.i"
+	@echo "... graphicUI.s"
+	@echo "... integrity.o"
+	@echo "... integrity.i"
+	@echo "... integrity.s"
+	@echo "... location.o"
+	@echo "... location.i"
+	@echo "... location.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
 	@echo "... player.o"
 	@echo "... player.i"
 	@echo "... player.s"
+	@echo "... saveIntegrity.o"
+	@echo "... saveIntegrity.i"
+	@echo "... saveIntegrity.s"
+	@echo "... savepoint.o"
+	@echo "... savepoint.i"
+	@echo "... savepoint.s"
+	@echo "... textUI.o"
+	@echo "... textUI.i"
+	@echo "... textUI.s"
 .PHONY : help
 
 

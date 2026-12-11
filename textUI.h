@@ -3,6 +3,7 @@
 #define TEXTUI_H
 
 #include <iostream>
+#include "gameEngine.h"
 using namespace std;
-
+void runTextUI();
 #endif

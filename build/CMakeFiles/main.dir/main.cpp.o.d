@@ -826,6 +826,6 @@ CMakeFiles/main.dir/main.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/print \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/unistd.h \
-  /Users/chen/Documents/GitHub/CSC103-Final/build/_deps/raylib-src/src/raylib.h \
-  /Users/chen/Documents/GitHub/CSC103-Final/drawtextbox.h \
+  /Users/chen/Documents/GitHub/CSC103-Final/textUI.h \
+  /Users/chen/Documents/GitHub/CSC103-Final/gameEngine.h \
   /Users/chen/Documents/GitHub/CSC103-Final/player.h
