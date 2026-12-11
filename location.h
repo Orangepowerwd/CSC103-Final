@@ -8,7 +8,7 @@ using namespace std;
 
 class Location {
 public:
-    Location();
+    Location(int id);
 };
 
 #endif

@@ -1,0 +1,22 @@
+Front Porch
+Where everything begins
+none
+true
+none
+You are at the Front Porch, there is a flashlight on the ground, you looked around and see a friend
+You are at the Front Porch, you looked around and see a friend 
+ENDDIALOGUE
+flashlight
+You picked up a flashlight
+friend
+Dill: You're too scared even to put your big toe in the Willie's yard? 
+Dill: I dare you to touch Willie's door.
+(You can brag)
+brag
+You: Ain't scared, just respectful.
+ENDITEM
+north 1
+south 2
+west 3
+east 4
+ENDDIRECTION

@@ -8,11 +8,10 @@ using namespace std;
 class Player {
 public:
     Player();
-
     string getName();
     void setName(string name);
 private:
-    int health;
+    int suspicion;
     int score;
     int courage;
     string name;

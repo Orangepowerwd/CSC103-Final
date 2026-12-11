@@ -2,9 +2,9 @@
 #include "player.h"
 
 Player::Player() {
-    health = 100;
+    suspicion = 0;
     score = 0;
-    courage = 100;
+    courage = 25;
     this->name = "Player";
 }
 
