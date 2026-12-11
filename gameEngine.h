@@ -11,7 +11,7 @@ class GameEngine {
 public:
     GameEngine();
     Player& getPlayer();
-    bool gameOver();                                                                                                                                                
+    bool isGameOver();                                                                                                                                                
 private:
     Player player;
     bool gameOver;

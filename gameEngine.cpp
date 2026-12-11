@@ -5,10 +5,12 @@ Player& GameEngine::getPlayer() {
     return player;
 }
 
-bool gameOver() {
-    return gameOver;
+
+
+bool GameEngine::isGameOver() {
+    return false;
 }
-    
+
 GameEngine::GameEngine() {
     // Initialize the game engine
     gameOver = false;
