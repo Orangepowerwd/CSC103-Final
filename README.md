@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 11, 2026, 9:50 AM)
+
+Reviewed the final project requirements and confirmed `raylib` / a graphic UI isn't needed for the text-based adventure, so I removed `raylib`, `graphicUI`, and `drawtextbox` from the project and `CMakeLists.txt` to keep the codebase focused on the terminal experience.
+
 ### Chen Zhi Lin (Dec 11, 2026, 9:39 AM)
 
 Added `.gitignore` and removed `build/` from Git tracking, wired all `.cpp` files into `CMakeLists.txt`, added header guards, started implementing `Player`, `GameEngine`, and `textUI` (along with fixing a `GameEngine` compile error), and verified that the project compiles and runs.
