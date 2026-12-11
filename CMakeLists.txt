@@ -21,7 +21,6 @@ add_executable(main
     location.cpp
     gameEngine.cpp
     textUI.cpp
-    graphicUI.cpp
     integrity.cpp
     saveIntegrity.cpp
     savepoint.cpp
