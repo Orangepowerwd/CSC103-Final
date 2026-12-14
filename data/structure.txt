@@ -1,0 +1,8 @@
+[Locationsomethi name] "Some place"
+[Description] "This place is like this"
+[Required items, Read as vector of strings until ENDREQUIRED] "none / something something ENDREQUIRED"
+[Can nap] "true/false"
+[Mini game ID] "-1"
+[Enter dialogues, read as vector of string until ENDDIALOGUE] "something something ENDDIALOGUE"
+[Items, read as vector of strings and vector of vectors of strings] "something 0 somethingDialogue ENDITEM"
+[Exit and corresponding room ID] "north 1 ENDDIRECTION"

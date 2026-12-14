@@ -6,13 +6,13 @@ none
 You are at the Front Porch, there is a flashlight on the ground, you looked around and see a friend
 You are at the Front Porch, you looked around and see a friend 
 ENDDIALOGUE
-flashlight
+flashlight 1
 You picked up a flashlight
-friend
+friend 3
 Dill: You're too scared even to put your big toe in the Willie's yard? 
 Dill: I dare you to touch Willie's door.
 (You can brag)
-brag
+brag 1
 You: Ain't scared, just respectful.
 ENDITEM
 north 1
