@@ -12,6 +12,13 @@ public:
     string getName();
     void setName(string name);
     void addItem(Item item, int amount);
+    int getSuspicion();
+    void setSuspicion(int amount);
+    int getScore();
+    void setScore(int amount);
+    int getCourage();
+    void setCourage(int amount);
+
 private:
     int suspicion;
     int score;

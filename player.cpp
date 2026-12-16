@@ -16,6 +16,30 @@ void Player::setName(string name) {
     this->name = name;
 }
 
+int Player::getSuspicion() {
+    return suspicion;
+}
+
+void Player::setSuspicion(int amount) {
+    suspicion = amount;
+}
+
+int Player::getScore() {
+    return score;
+}
+
+void Player::setScore(int amount) {
+    score = amount;
+}
+
+int Player::getCourage() {
+    return courage;
+}
+
+void Player::setCourage(int amount) {
+    courage = amount;
+}
+
 void Player::addItem(Item item, int amount) {
     // Check if the item already exists in the inventory
     for (size_t i = 0; i < inventory.size(); ++i) {

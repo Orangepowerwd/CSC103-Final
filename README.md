@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 16, 2026, 1:13 AM)
+
+Updated `Item` with `getName()` and `getDescription()`, and expanded `Player` to track `suspicion`, `score`, `courage`, and stacked inventory items (`addItem` with quantities).
+
 ### Chen Zhi Lin (Dec 16, 2026, 12:43 AM)
 
 Added the `Item` class and `data/structure.txt` template, updated `front-porch.txt` to match the full room format, and implemented `Location` file parsing to load room details, required items, nap/minigame flags, dialogues, items, and exits from `data/maps.txt`.
