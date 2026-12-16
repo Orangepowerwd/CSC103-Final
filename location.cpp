@@ -4,13 +4,96 @@
 
 Location::Location(int id) {
     ifstream maps("./data/maps.txt");
-    int mapID;
+    string mapID;
+
+    //find the map file name for the given id
     string filename;
     for(int i = 0; i <= id; i++) {
         getline(maps, mapID);
         getline(maps, filename);
     }
+    //loads the map file
     ifstream mapFile("./data/" + filename + ".txt");
-    
-    maps.close();
+    getline(mapFile, name);
+    getline(mapFile, description);
+
+    //loads required items and their amounts and dialogues
+    string requiredItem;
+    int requiredItemAmount;
+    string requiredItemDialogue;
+    mapFile >> requiredItem;
+    if(requiredItem != "none") {
+        mapFile >> requiredItemAmount;
+        mapFile.ignore(); // ignore the newline character after the integer
+        getline(mapFile, requiredItemDialogue);
+        
+        requiredItems.push_back(requiredItem);
+        requiredItemAmounts.push_back(requiredItemAmount);
+        requiredItemDialogues.push_back(requiredItemDialogue);
+
+        while(mapFile >> requiredItem && requiredItem != "ENDREQUIRED") {
+            mapFile >> requiredItemAmount;
+            mapFile.ignore(); // ignore the newline character after the integer
+            getline(mapFile, requiredItemDialogue);
+            requiredItems.push_back(requiredItem);
+            requiredItemAmounts.push_back(requiredItemAmount);
+            requiredItemDialogues.push_back(requiredItemDialogue);
+        }
+    }
+
+    mapFile >> nap;
+    mapFile >> minigame;
+    mapFile.ignore(); // ignore the newline character after the integer
+
+    //loads enter dialogues
+    string dialogue;
+    while(getline(mapFile, dialogue) && dialogue != "ENDDIALOGUE") {
+        dialogues.push_back(dialogue);
+    }
+
+    //loads items and their amounts and dialogues
+    string itemName;
+    int itemAmount;
+    string itemDescription;
+    string itemDialogue;
+    mapFile >> itemName;
+    if(itemName != "none") {
+        mapFile >> itemAmount;
+        mapFile.ignore(); // ignore the newline character after the integer
+        getline(mapFile, itemDescription);
+        vector<string> itemDialoguesTemp;
+
+        while(getline(mapFile, itemDialogue) && itemDialogue != "ENDITEM") {
+            itemDialoguesTemp.push_back({itemDialogue});
+        }
+        Item newItem(itemName, itemDescription);
+        items.push_back(newItem);
+        itemAmounts.push_back(itemAmount);
+        itemDialogues.push_back(itemDialoguesTemp);
+
+        while(mapFile >> itemName && itemName != "ENDITEMS") {
+            mapFile >> itemAmount;
+            mapFile.ignore(); // ignore the newline character after the integer
+            getline(mapFile, itemDescription);
+            vector<string> itemDialoguesTemp;
+            while(getline(mapFile, itemDialogue) && itemDialogue != "ENDITEM") {
+                itemDialoguesTemp.push_back({itemDialogue});
+            }
+            Item newItem(itemName, itemDescription);
+            items.push_back(newItem);
+            itemAmounts.push_back(itemAmount);
+            itemDialogues.push_back(itemDialoguesTemp);
+        }
+        
+    }
+
+    //loads exits and their locations
+    string exit;
+    int exitLocation;
+    while(mapFile >> exit && exit != "ENDDIRECTIONS") {
+        mapFile >> exitLocation;
+        exits.push_back(exit);
+        exitLocations.push_back(exitLocation);
+    }
+
 }
