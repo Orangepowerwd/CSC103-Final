@@ -4,6 +4,9 @@
 
 #include <iostream>
 #include "gameEngine.h"
+
 using namespace std;
 void runTextUI();
+void readText(const vector<string>& text, GameEngine& engine, double delayTime = 0.0);
+void readHeader(const vector<string>& text, GameEngine& engine);
 #endif

@@ -12,6 +12,19 @@ using namespace std;
 class Location {
 public:
     Location(int id);
+    string getName();
+    string getDescription();
+    vector<string> getRequiredItems();
+    vector<string> getRequiredItemDialogues();
+    vector<int> getRequiredItemAmounts();
+    bool canNap();
+    int getMinigame();
+    vector<string> getDialogues();
+    vector<Item> getItems();
+    vector<int> getItemAmounts();
+    vector<vector<string>> getItemDialogues();
+    vector<string> getExits();
+    vector<int> getExitLocations();
 private:
     string name; //location name
     string description; //place description

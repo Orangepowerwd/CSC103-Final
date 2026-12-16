@@ -16,12 +16,12 @@ FetchContent_MakeAvailable(raylib)
 # ==========================================================
 add_executable(main
     main.cpp
-    drawtextbox.cpp
     player.cpp
     location.cpp
     gameEngine.cpp
     textUI.cpp
     integrity.cpp
+    item.cpp
     saveIntegrity.cpp
     savepoint.cpp
 )

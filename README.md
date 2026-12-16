@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 16, 2026, 1:16 AM)
+
+Added getters and setters in `Player` for `suspicion`, `score`, and `courage`.
+
 ### Chen Zhi Lin (Dec 16, 2026, 1:13 AM)
 
 Updated `Item` with `getName()` and `getDescription()`, and expanded `Player` to track `suspicion`, `score`, `courage`, and stacked inventory items (`addItem` with quantities).

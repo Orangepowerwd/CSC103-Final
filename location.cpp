@@ -97,3 +97,47 @@ Location::Location(int id) {
     }
 
 }
+
+string Location::getName() {
+    return name;
+}
+
+string Location::getDescription() {
+    return description;
+}
+
+vector<string> Location::getRequiredItems() {
+    return requiredItems;
+}
+
+vector<string> Location::getRequiredItemDialogues() {
+    return requiredItemDialogues;
+}
+
+vector<int> Location::getRequiredItemAmounts() {
+    return requiredItemAmounts;
+}
+
+bool Location::canNap() {
+    return nap;
+}
+
+int Location::getMinigame() {
+    return minigame;
+}
+
+vector<string> Location::getDialogues() {
+    return dialogues;
+}
+
+vector<Item> Location::getItems() {
+    return items;
+}
+
+vector<int> Location::getItemAmounts() {
+    return itemAmounts;
+}
+
+vector<vector<string>> Location::getItemDialogues() {
+    return itemDialogues;
+}

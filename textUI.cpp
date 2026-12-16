@@ -1,6 +1,23 @@
 // Terminal text user interface
 #include "textUI.h"
 
+//From Gemini: delay using thread and chrono libraries
+
+void readText(const vector<string>& text, GameEngine& engine, double delayTime) {
+    for (int i = 0; i < text.size(); i++) {
+        cout << text[i] << endl;
+        engine.delay(delayTime * 1000); // Delay in milliseconds
+    }
+}
+
+void readHeader(const vector<string>& text, GameEngine& engine) {
+    cout << text[0] << endl;
+    cout << text[1] << endl;
+    cout << text[2] << endl;
+    cout << "[" << text[3] << "]" << "[" << text[4] << "]" << "[" << text[5] << "]" << endl;
+    cout << text[6] << endl;
+}
+
 void runTextUI() {
     cout << "Loading Text User Interface..." << endl;
     GameEngine engine; // Create an instance of GameEngine
@@ -10,5 +27,20 @@ void runTextUI() {
     string playerName;
     cin >> playerName;
     engine.getPlayer().setName(playerName);
-    cout << "Hello, " << engine.getPlayer().getName() << "! Let's start the game." << endl;
+    engine.delay(500.0); // Delay for 500 milliseconds
+    cout << "Hello, " << engine.getPlayer().getName() << "! Let's start the game." << endl; 
+    readText(engine.loadMaps(), engine); // Load maps for the game
+    cout << endl;
+    engine.delay(500.0); // Delay for 500 milliseconds
+    readText(engine.readBeginningStory(), engine, 2.0); // Read the beginning story
+    engine.delay(500.0); // Delay for 500 milliseconds
+    cout << endl;
+    engine.setCurrentLocation(0); // Set the current location to the first map
+    readHeader(engine.header(), engine); // Display the header information
+    cout << engine.getLocationDescription() << endl;
+    if(!engine.getLocationDescription().empty()) {
+        engine.delay(500.0); // Delay for 500 milliseconds
+    }
+    
+
 }
