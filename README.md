@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 16, 2026, 12:43 AM)
+
+Added the `Item` class and `data/structure.txt` template, updated `front-porch.txt` to match the full room format, and implemented `Location` file parsing to load room details, required items, nap/minigame flags, dialogues, items, and exits from `data/maps.txt`.
+
 ### Chen Zhi Lin (Dec 11, 2026, 10:42 AM)
 
 Structured the map data layout using `data/Maps.txt` as an index linked to individual room `.txt` files (starting with `front-porch.txt`), and updated `Location` and `Player` accordingly.
