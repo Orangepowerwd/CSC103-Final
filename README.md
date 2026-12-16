@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 16, 2026, 3:36 AM)
+
+Added `item.cpp` to `CMakeLists.txt`, implemented `GameEngine` map loading (with `Location*` heap management, destructor cleanup, and visited-location tracking), wired up `data/beginning_story.txt` and `Location` getters, and built the status `header()` + `readText()`/`readHeader()` flow in `textUI`.
+
 ### Chen Zhi Lin (Dec 16, 2026, 1:16 AM)
 
 Added getters and setters in `Player` for `suspicion`, `score`, and `courage`.
