@@ -1,6 +1,9 @@
 # CSC103-Final Summary
 
 ## Updates History
+### Mahian Tahmid (Dec 17, 2026, 3:28 PM)
+
+Completed Section 3 (Rooms 5–9): created `data/willies-front-yard.txt`, `data/whispering-lawn.txt`, `data/side-yard.txt`, `data/backyard.txt`, and `data/willies-porch.txt`.
 ### Mahian Tahmid (Dec 16, 2026, 9:27 PM)
 
 Completed Section 2 (Rooms 0–4): updated `data/front-porch.txt` and `data/willies-block.txt`, and created `data/living-room.txt`, `data/bedroom.txt`, and `data/kitchen.txt`.

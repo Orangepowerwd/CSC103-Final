@@ -1,0 +1,13 @@
+Willie's Porch
+Creaking wooden steps guarded by a black cat
+none
+0
+1
+The porch steps groan beneath your weight as you climb toward the heavy front door.
+Sitting dead center on the welcome mat is a sleek black cat, its bright yellow eyes locked straight onto yours without blinking.
+It tilts its head, almost as if it is waiting for you to answer something before it will let you pass to the door north of here.
+ENDDIALOGUE
+none
+south 5
+north 10
+ENDDIRECTIONS

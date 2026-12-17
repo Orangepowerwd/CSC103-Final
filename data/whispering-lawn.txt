@@ -1,0 +1,20 @@
+Whispering Lawn
+Knee-high weeds swaying in the cold breeze
+none
+0
+-1
+The grass here is long enough to reach your knees, whispering gently even though the air feels dead still.
+Half-buried near a leaning wooden fence, the dull glint of metal catches your flashlight beam.
+Pinned right under the blade is a folded square of yellowed paper fluttering in the breeze.
+ENDDIALOGUE
+shovel 1
+A rusted garden shovel
+You tug the heavy shovel free from the tangled grass. The blade is caked with fresh dirt.
+ENDITEM
+letter_1 1
+A folded note titled An Ode to a House
+You unfold the note and read shaky ink: "An Ode to a House — They keep sliding their secrets through the slot and the walls remember every word. Do not wake what sleeps inside."
+ENDITEM
+ENDITEMS
+east 5
+ENDDIRECTIONS

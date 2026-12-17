@@ -1,0 +1,14 @@
+Willie's Front Yard
+Overgrown grass, crooked trees and a cracked stone path
+none
+0
+-1
+There lies the old rusty looking door and you push it to step into Willie's property. The hinges make a long sharp noise. Dry leaves shatter softly under every step you take. The massive dark house looms ahead, its upper windows stare at you like a pair of hungry eyes.
+A wild stretch of tall grass spreads out to the west, a narrow hedge path cuts along the east side of the house and the cracked stone path leads north toward the porch.
+ENDDIALOGUE
+none
+south 1
+west 6
+east 7
+north 9
+ENDDIRECTIONS

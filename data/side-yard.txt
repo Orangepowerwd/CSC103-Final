@@ -1,0 +1,13 @@
+Side Yard
+A narrow shadow path along the hedges
+none
+0
+-1
+Tall, untrimmed hedges press in on both sides, turning the walkway into a dark tunnel.
+At the north end of the path, a wooden gate to the backyard is jammed shut by a heavy mound of packed dirt and tangled roots.
+You'll need something sturdy to dig it clear before you can squeeze through.
+ENDDIALOGUE
+none
+west 5
+north 8
+ENDDIRECTIONS
