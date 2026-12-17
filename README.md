@@ -1,7 +1,8 @@
 # CSC103-Final Summary
 
 ## Updates History
-
+### Mahian Tahmid (Dec 16, 2026, 8:10 PM)
+Wrote `data/beginning_story.txt`, mapped out all 20 rooms in `data/Maps.txt`, and renamed `willies-block.txt`.
 ### Chen Zhi Lin (Dec 16, 2026, 3:36 AM)
 
 Added `item.cpp` to `CMakeLists.txt`, implemented `GameEngine` map loading (with `Location*` heap management, destructor cleanup, and visited-location tracking), wired up `data/beginning_story.txt` and `Location` getters, and built the status `header()` + `readText()`/`readHeader()` flow in `textUI`.
