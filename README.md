@@ -1,6 +1,10 @@
 # CSC103-Final Summary
 
 ## Updates History
+### Mahian Tahmid (Dec 16, 2026, 9:27 PM)
+
+Completed Section 2 (Rooms 0–4): updated `data/front-porch.txt` and `data/willies-block.txt`, and created `data/living-room.txt`, `data/bedroom.txt`, and `data/kitchen.txt`.
+
 ### Mahian Tahmid (Dec 16, 2026, 8:10 PM)
 Wrote `data/beginning_story.txt`, mapped out all 20 rooms in `data/Maps.txt`, and renamed `willies-block.txt`.
 ### Chen Zhi Lin (Dec 16, 2026, 3:36 AM)
