@@ -1,0 +1,10 @@
+Bedroom
+Your safe space to catch your breath
+none
+1
+-1
+Your bed is still unmade and the sound of your fan makes the room feel calm and safe. If things get too overwhelming, you can always come back here to take a nap and to calm your nerves.
+ENDDIALOGUE
+none
+east 0
+ENDDIRECTIONS

@@ -1,0 +1,12 @@
+Living Room
+Warm and quiet inside your house
+none
+0
+-1
+The living room is lit by a lamp in the corner. Feeling safe and sound from all the darkness outside.
+Through the front window, you can barely see Willie's house to the north because of the trees and the branches.
+You remember Dill showing a brave appearance outside but he was very shackened inside.
+ENDDIALOGUE
+none
+north 0
+ENDDIRECTIONS

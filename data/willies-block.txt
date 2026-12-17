@@ -1,2 +1,11 @@
-Willie Street
-Across the Willie street is where Willie's house is located
+Willie's Block
+You see the quiet street outside Willie's property
+none
+0
+-1
+The streetlights' buzzing sound becomes stronger as you walk up the sidewalk toward the end of the block. All your neighbors' porch lights are off and the shadows of the trees and branches stretch across the pavement. Just north of here, Willie's tall crooked fence leans over the sidewalk.
+ENDDIALOGUE
+none
+south 0
+north 5
+ENDDIRECTIONS
