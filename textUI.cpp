@@ -32,7 +32,7 @@ void runTextUI() {
     readText(engine.loadMaps(), engine); // Load maps for the game
     cout << endl;
     engine.delay(500.0); // Delay for 500 milliseconds
-    readText(engine.readBeginningStory(), engine, 2.0); // Read the beginning story
+    //readText(engine.readBeginningStory(), engine, 2.0); // Read the beginning story
     engine.delay(500.0); // Delay for 500 milliseconds
     cout << endl;
     engine.setCurrentLocation(0); // Set the current location to the first map
@@ -40,6 +40,17 @@ void runTextUI() {
     cout << engine.getLocationDescription() << endl;
     if(!engine.getLocationDescription().empty()) {
         engine.delay(500.0); // Delay for 500 milliseconds
+    }
+    string command;
+    while (!engine.isGameOver()) {
+        cout << "Enter a command: ";
+        cin >> command;
+        cout << endl;
+        readText(engine.processCommand(command), engine);
+        if (!engine.isGameOver()) {
+            cout << endl;
+            readHeader(engine.header(), engine); // Display the header information
+        }
     }
     
 

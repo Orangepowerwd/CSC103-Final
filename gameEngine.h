@@ -10,6 +10,7 @@
 #include <thread>
 #include <chrono>
 #include <vector>
+#include <cctype> // for tolower
 #include "player.h"
 #include "location.h"
 using namespace std;
@@ -28,15 +29,20 @@ public:
     void setCurrentLocation(int mapID);
     string getLocationName();
     string getLocationDescription();
+    vector<string> processCommand(const string& command);
+    vector<string> miniGameText();
+
 
 private:
     Player player;
     bool gameOver;
-    string currentLocation;
+    Location* currentLocation;
+    string currentLocationName;
     int currentLocationID;
     vector<Location*> locations;
     vector<bool> visitedLocations;
     string locationDescription;
+    int numZeroCourage;
 };
 
 #endif

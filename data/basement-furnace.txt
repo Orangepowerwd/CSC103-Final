@@ -1,14 +1,18 @@
 Basement Furnace
 A damp stone cellar dominated by an iron furnace
-basement_key
+basement_key 1
+The cellar door is padlocked. You need the basement key to unlock it.
+ENDREQUIRED
 0
 -1
 You unlock the cellar padlock and creep down the steep wooden stairs into the freezing basement.
 A massive cast-iron furnace looms in the corner like a sleeping beast, its pipes rattling faintly in the silence.
 Hanging from a rusty nail on the brick wall beside the furnace is a tarnished silver key, and a faint sound of footsteps echoes from the floor above.
 ENDDIALOGUE
-upstairs_key 1
+upstairs_key 1 1 0
 A tarnished silver key for the upper floor
+You tuck the silver upstairs key away.
+You hold up the tarnished silver key for the upper floor.
 You lift the cold silver key off the nail. Whoever locked the upstairs rooms didn't want anyone wandering up there in the dark.
 ENDITEM
 ENDITEMS

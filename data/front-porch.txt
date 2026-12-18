@@ -5,10 +5,11 @@ none
 -1
 It was a crisp night and the night air is giving gentle chills. You are standing on a wooden front porch. Down the block to the north, there lies the Willie's house, sitting behind the trees and in the dark. Dill's footprint is still fresh on the bottom of the porch step, pointing towards the streets.
 ENDDIALOGUE
-flashlight 1
+flashlight 1 1 0
 A heavy metal flashlight
+You turn off the flashlight.
 You turn on the flashlight and the beam cuts through the darkness.
-You will be needing it.
+You picked up the flashlight. You will be needing it.
 ENDITEM
 ENDITEMS
 north 1

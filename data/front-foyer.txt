@@ -1,6 +1,8 @@
 Front Foyer
 A dim entryway smelling of cedar and old dust
-house_key
+house_key 1
+The heavy front door is locked. You need the brass house key to open it.
+ENDREQUIRED
 0
 -1
 The brass key scrapes inside the rusted lock, and with a heavy click, Willie's front door swings open.

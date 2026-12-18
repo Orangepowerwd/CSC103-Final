@@ -7,12 +7,16 @@ The grass here is long enough to reach your knees, whispering gently even though
 Half-buried near a leaning wooden fence, the dull glint of metal catches your flashlight beam.
 Pinned right under the blade is a folded square of yellowed paper fluttering in the breeze.
 ENDDIALOGUE
-shovel 1
+shovel 1 1 0
 A rusted garden shovel
+You lower the shovel.
+You grip the shovel, ready to dig.
 You tug the heavy shovel free from the tangled grass. The blade is caked with fresh dirt.
 ENDITEM
-letter_1 1
+letter_1 1 1 0
 A folded note titled An Ode to a House
+You fold the note back up.
+You read the note: "An Ode to a House — They keep sliding their secrets through the slot and the walls remember every word. Do not wake what sleeps inside."
 You unfold the note and read shaky ink: "An Ode to a House — They keep sliding their secrets through the slot and the walls remember every word. Do not wake what sleeps inside."
 ENDITEM
 ENDITEMS

@@ -7,8 +7,10 @@ A towering brick fireplace dominates the room, its grate choked with cold gray a
 Sheet-draped armchairs sit frozen in a circle and a folded letter rests neatly on the dusty mantel as if someone left it there on purpose.
 On the north wall beside the chimney, a padlocked cellar door leads down into the dark basement.
 ENDDIALOGUE
-letter_3 1
+letter_3 1 1 0
 A neatly folded letter resting on the mantel
+You fold the third note back up.
+You read the letter: "Third Note — People on this block tell stories about the dark because they are afraid to knock. I never hurt a soul who stepped onto my porch."
 You unfold the paper and read careful handwriting: "Third Note — People on this block tell stories about the dark because they are afraid to knock. I never hurt a soul who stepped onto my porch."
 ENDITEM
 ENDITEMS

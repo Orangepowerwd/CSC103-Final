@@ -7,8 +7,10 @@ The sharp scent of old cedar hits you as soon as you pull the closet door open.
 Rows of oversized coats hang in the shadows, looking uncomfortably like people standing shoulder to shoulder in the dark.
 As you brush past a moth-eaten overcoat, something heavy clinks inside its front pocket.
 ENDDIALOGUE
-basement_key 1
+basement_key 1 1 0
 A cold iron key tagged Cellar
+You put the cellar key back in your pocket.
+You hold up the heavy iron key tagged "Cellar."
 You reach into the coat pocket and pull out a heavy iron key with a faded paper tag that reads "Cellar."
 ENDITEM
 ENDITEMS

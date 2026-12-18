@@ -25,6 +25,9 @@ public:
     vector<vector<string>> getItemDialogues();
     vector<string> getExits();
     vector<int> getExitLocations();
+    void takeItem(int index, int amount);
+    void setMinigameCompleted(bool completed);
+    bool isMinigameCompleted();
 private:
     string name; //location name
     string description; //place description
@@ -33,12 +36,14 @@ private:
     vector<int> requiredItemAmounts; //how many of each item is needed
     bool nap; //can we sleep zzz?
     int minigame;//minigame id -1 for none
+    bool minigameCompleted; //has the minigame been completed
     vector<string> dialogues; //short dialogue when enter the location
     vector<Item> items; //items in the location
     vector<int> itemAmounts; //how many of each item is in the location
     vector<vector<string>> itemDialogues; //what the player sees when they pick up an item
     vector<string> exits; //exits commands
     vector<int> exitLocations; //where the exits lead
+
 
 };
 

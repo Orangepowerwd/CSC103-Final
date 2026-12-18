@@ -5,8 +5,10 @@ none
 -1
 The kitchen doesn't have any dinner and the clock on the stove ticks loudly in the dark. On the table sits a half-opened snack for a quick burst of courage before leaving the house.
 ENDDIALOGUE
-chocolate 1
+chocolate 1 1 1
 A sweet chocolate bar
+You eat the chocolate bar. A wave of calm washes over you.
+You eat the chocolate bar. A wave of calm washes over you.
 You take the chocolate bar. Nothing calms racing nerves like sugar.
 ENDITEM
 ENDITEMS

@@ -5,9 +5,10 @@
 Location::Location(int id) {
     ifstream maps("./data/maps.txt");
     string mapID;
+    string filename;
+    minigameCompleted = false;
 
     //find the map file name for the given id
-    string filename;
     for(int i = 0; i <= id; i++) {
         getline(maps, mapID);
         getline(maps, filename);
@@ -54,32 +55,40 @@ Location::Location(int id) {
     //loads items and their amounts and dialogues
     string itemName;
     int itemAmount;
+    bool canPickup;
+    bool canUse;
     string itemDescription;
+    string state0Text;
+    string state1Text;
     string itemDialogue;
     mapFile >> itemName;
     if(itemName != "none") {
-        mapFile >> itemAmount;
+        mapFile >> itemAmount >> canPickup >> canUse;
         mapFile.ignore(); // ignore the newline character after the integer
         getline(mapFile, itemDescription);
+        getline(mapFile, state0Text);
+        getline(mapFile, state1Text);
         vector<string> itemDialoguesTemp;
 
         while(getline(mapFile, itemDialogue) && itemDialogue != "ENDITEM") {
             itemDialoguesTemp.push_back({itemDialogue});
         }
-        Item newItem(itemName, itemDescription);
+        Item newItem(itemName, itemDescription, canPickup, canUse, state0Text, state1Text);
         items.push_back(newItem);
         itemAmounts.push_back(itemAmount);
         itemDialogues.push_back(itemDialoguesTemp);
 
         while(mapFile >> itemName && itemName != "ENDITEMS") {
-            mapFile >> itemAmount;
+            mapFile >> itemAmount >> canPickup >> canUse;
             mapFile.ignore(); // ignore the newline character after the integer
             getline(mapFile, itemDescription);
+            getline(mapFile, state0Text);
+            getline(mapFile, state1Text);
             vector<string> itemDialoguesTemp;
             while(getline(mapFile, itemDialogue) && itemDialogue != "ENDITEM") {
                 itemDialoguesTemp.push_back({itemDialogue});
             }
-            Item newItem(itemName, itemDescription);
+            Item newItem(itemName, itemDescription, canPickup, canUse, state0Text, state1Text);
             items.push_back(newItem);
             itemAmounts.push_back(itemAmount);
             itemDialogues.push_back(itemDialoguesTemp);
@@ -140,4 +149,33 @@ vector<int> Location::getItemAmounts() {
 
 vector<vector<string>> Location::getItemDialogues() {
     return itemDialogues;
+}
+
+vector<string> Location::getExits() {
+    return exits;
+}
+
+vector<int> Location::getExitLocations() {
+    return exitLocations;
+}
+
+void Location::setMinigameCompleted(bool completed) {
+    minigameCompleted = completed;
+}
+
+bool Location::isMinigameCompleted() {
+    return minigameCompleted;
+}
+
+void Location::takeItem(int index, int amount) {
+    if (index >= 0 && index < (int)itemAmounts.size()) {
+        itemAmounts[index] -= amount;
+        if (itemAmounts[index] <= 0) {
+            items.erase(items.begin() + index);
+            itemAmounts.erase(itemAmounts.begin() + index);
+            if (index < (int)itemDialogues.size()) {
+                itemDialogues.erase(itemDialogues.begin() + index);
+            }
+        }
+    }
 }

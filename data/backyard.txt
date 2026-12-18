@@ -1,18 +1,24 @@
 Backyard
 A wild yard shadowed by a dead oak tree
-shovel
+shovel 1
+The gate is jammed shut with packed dirt. You need a shovel to dig it clear.
+ENDREQUIRED
 0
 -1
 Using your shovel, you clear away the packed dirt at the gate and slip into Willie's backyard.
 A massive dead oak stretches twisted branches over the yard and near its roots sits a patch of freshly turned soil.
 A weathered envelope is staked into the mud right beside it—and something metallic is buried just underneath.
 ENDDIALOGUE
-letter_2 1
+letter_2 1 1 0
 A mud-stained letter staked near the oak tree
+You tuck the damp letter away.
+You read the letter: "Second Warning — I locked the front door and buried the key beneath the old oak. If you are foolish enough to dig it up, remember the house watches the porch."
 You pull the damp letter free: "Second Warning — I locked the front door and buried the key beneath the old oak. If you are foolish enough to dig it up, remember the house watches the porch."
 ENDITEM
-house_key 1
+house_key 1 1 0
 A heavy brass house key
+You slip the brass key back into your pocket.
+You hold up the cold brass key—it looks just right for Willie's front door.
 You dig into the loose dirt and pull out a cold brass key. It looks just right for Willie's front door.
 ENDITEM
 ENDITEMS
