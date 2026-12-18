@@ -1,0 +1,18 @@
+The Toy Graveyard
+The left eye room, piled high with lost neighborhood toys
+none
+0
+-1
+Moonlight spills through the round window illuminating mountains of forgotten toys from up and down Radley Street.
+Scuffed baseballs, cracked plastic dolls and a rusted tricycle crowd the dusty floorboards, making your chest tighten as the shadows shift.
+Wedged beneath the overturned tricycle, the dull gleam of an iron crowbar catches your flashlight beam.
+ENDDIALOGUE
+crowbar 1 1 0
+A heavy iron crowbar
+You lower the heavy iron crowbar back to your side.
+You grip the cold iron crowbar tightly strong enough to pry open boarded up wood.
+You pull the heavy crowbar free from beneath the overturned tricycle. This could pry open anything nailed shut.
+ENDITEM
+ENDITEMS
+east 15
+ENDDIRECTIONS

@@ -1,0 +1,18 @@
+The Watcher's Study
+The right eye room, lined with maps and yellowed notes
+none
+0
+-1
+From this round window, you can see the entire quiet stretch of Radley Street glowing faintly under the streetlamps.
+A dusty mahogany desk sits in the center of the room covered in old hand drawn street maps and faded newspaper clippings.
+Resting right beside an unlit brass lamp is one last folded letter addressed to anyone brave enough to climb the stairs.
+ENDDIALOGUE
+letter_4 1 1 0
+A yellowed letter resting on the study desk
+You fold the final letter and tuck it away.
+You read the final letter: "Fourth and Final Truth — The kids on Radley Street called this a monster house, so I let them believe it. Better they fear the dark than learn how lonely an empty house really is. If you made it this far, check the attic."
+You pick up the final letter and read the faded ink: "Fourth and Final Truth — The kids on Radley Street called this a monster house, so I let them believe it. Better they fear the dark than learn how lonely an empty house really is. If you made it this far, check the attic."
+ENDITEM
+ENDITEMS
+west 15
+ENDDIRECTIONS

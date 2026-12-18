@@ -1,0 +1,17 @@
+Upstairs Landing
+A creaking upper balcony beneath two dark windows
+upstairs_key 1
+A heavy iron gate blocks the top of the stairs. You need the upstairs key to unlock it.
+ENDREQUIRED
+0
+-1
+The silver key turns in the rusted padlock, and the iron gate swings back with a low groan.
+Two round windows stare out into the night from the rooms on either side—just like the eyes you saw from the front yard.
+A doorway opens west toward the left eye room, another leads east to the right eye room, and a shadowy corridor stretches north toward the attic.
+ENDDIALOGUE
+none
+south 11
+west 16
+east 17
+north 18
+ENDDIRECTIONS

@@ -1,0 +1,15 @@
+The Boarded Attic
+A quiet sanctuary lit by a dusty skylight
+crowbar 1
+Thick wooden planks are nailed tightly across the attic door. You need a crowbar to pry them off.
+ENDREQUIRED
+0
+-1
+You wedge the crowbar beneath the nailed planks and wrench them loose with a sharp crack, pushing open the attic door.
+Soft moonlight pours through a dusty skylight onto a corner piled with old blankets and Dill scrambles out wide eyed and grabbing your sleeve in relief.
+The groaning floorboards fall completely silent around you.
+You survived the dare, uncovered Willie's secret, and finally found Dill.
+ENDDIALOGUE
+none
+south 18
+ENDDIRECTIONS

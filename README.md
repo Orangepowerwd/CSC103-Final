@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Mahian Tahmid (Dec 18, 2026, 3:09 PM)
+
+Completed Section 5 (Rooms 15–19): created `data/upstairs-landing.txt`, `data/toy-graveyard.txt`, `data/watchers-study.txt`, `data/hall-of-shifting-doors.txt`, and `data/boarded-attic.txt` using the updated map format. All 20 rooms are now complete.
+
 ### Chen Zhi Lin (Dec 18, 2026, 11:54 AM)
 
 Added item pickup/use flags (`canPickup`, `canUse`) and toggleable state messages (`state0Text`/`state1Text`), wired `Player::useItem`, room `requiredItems` lock checks, movement courage drain with the 0-courage ending, and the `chocolate` command, fixed `textUI` header update order, and synced existing room files (0–14) to the new format.

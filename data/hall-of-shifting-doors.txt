@@ -1,0 +1,13 @@
+Hall of Shifting Doors
+A narrow corridor where the walls seem to breathe
+none
+0
+2
+The air turns freezing the instant you step into the hall, and the floorboards shudder beneath your sneakers.
+Ahead of you, three identical wooden doors groan and shift in the dark, swapping places before snapping shut.
+Only one door leads north to the attic—and the house is waiting to punish a wrong guess.
+ENDDIALOGUE
+none
+south 15
+north 19
+ENDDIRECTIONS
