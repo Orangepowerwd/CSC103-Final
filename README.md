@@ -1,6 +1,10 @@
 # CSC103-Final Summary
 
 ## Updates History
+### Mahian Tahmid (Dec 18, 2026, 4:11 PM)
+
+Added the `rand()` mini-game (`case 2` — Hall of Shifting Doors) and `srand(time(0))` seeding in `gameEngine.cpp` for Room 18 (`hall-of-shifting-doors.txt`), and verified clean compilation with `g++`.
+
 
 ### Mahian Tahmid (Dec 18, 2026, 3:09 PM)
 

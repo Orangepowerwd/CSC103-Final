@@ -1,5 +1,7 @@
 //Main game logic
 #include "gameEngine.h"
+#include <cstdlib>
+#include <ctime>
 
 Player& GameEngine::getPlayer() {
     return player;
@@ -23,6 +25,7 @@ GameEngine::GameEngine() {
     currentLocation = nullptr;
     currentLocationID = -1;
     numZeroCourage = 0;
+    srand(time(0));
 }
 
 GameEngine::~GameEngine() {
@@ -129,6 +132,46 @@ vector<string> GameEngine::miniGameText() {
                 // Implement mini-game 1 logic here
                 success = true; // Placeholder for success/failure
                 break;
+                case 2: {
+                // Room 18 (Hall of Shifting Doors): 3-Door rand() Mini-Game
+                int safeDoor = rand() % 3 + 1;
+                string guess;
+
+                cout << "\n--- HALL OF SHIFTING DOORS ---" << endl;
+                cout << "Three wooden doors shift in the dark. Only ONE door is safe!" << endl;
+                cout << "You have 2 tries to pick the safe door." << endl;
+
+                for (int attempt = 1; attempt <= 2; ++attempt) {
+                    cout << "Attempt " << attempt << " of 2 - Pick a door (1, 2, or 3): ";
+                    getline(cin, guess);
+                    while (guess != "1" && guess != "2" && guess != "3") {
+                        if (!guess.empty()) {
+                            cout << "Invalid choice. Pick 1, 2, or 3: ";
+                        }
+                        getline(cin, guess);
+                    }
+
+                    if (guess == to_string(safeDoor)) {
+                        cout << "Door " << guess << " swings open safely! The path north to the attic is clear." << endl;
+                        success = true;
+                        break;
+                    } else {
+                        cout << "Wrong door! The house attacks you in the dark! (-10 Courage)" << endl;
+                        player.setCourage(player.getCourage() - 10);
+                        if (player.getCourage() < 0) {
+                            player.setCourage(0);
+                        }
+                        if (player.getCourage() == 0) {
+                            break;
+                        }
+                    }
+                }
+
+                if (!success) {
+                    cout << "The safe door was Door " << safeDoor << ". You barely stumble past it." << endl;
+                }
+                break;
+            }
             default:
                 cout << "Unknown mini-game ID." << endl;
                 break;
