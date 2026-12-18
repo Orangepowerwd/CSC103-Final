@@ -1,0 +1,15 @@
+Main Hallway
+A long corridor lined with crooked portraits
+none
+0
+-1
+The wooden floorboards groan with every step as you move down the narrow hallway.
+Faded family portraits stare down from the walls, and the air grows colder the further you walk from the front door.
+A heavy wooden door sits to the west, a doorway smelling of cold ash opens to the east, and a grand staircase rises to the north.
+ENDDIALOGUE
+none
+south 10
+west 12
+east 13
+north 15
+ENDDIRECTIONS

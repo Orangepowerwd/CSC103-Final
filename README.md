@@ -1,6 +1,9 @@
 # CSC103-Final Summary
 
 ## Updates History
+### Mahian Tahmid (Dec 17, 2026, 9:16 PM)
+
+Completed Section 4 (Rooms 10–14): created `data/front-foyer.txt`, `data/main-hallway.txt`, `data/cedar-coat-closet.txt`, `data/chimney-living-room.txt`, and `data/basement-furnace.txt`.
 ### Mahian Tahmid (Dec 17, 2026, 3:28 PM)
 
 Completed Section 3 (Rooms 5–9): created `data/willies-front-yard.txt`, `data/whispering-lawn.txt`, `data/side-yard.txt`, `data/backyard.txt`, and `data/willies-porch.txt`.
