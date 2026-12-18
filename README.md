@@ -1,6 +1,11 @@
 # CSC103-Final Summary
 
 ## Updates History
+
+### Chen Zhi Lin (Dec 18, 2026, 11:54 AM)
+
+Added item pickup/use flags (`canPickup`, `canUse`) and toggleable state messages (`state0Text`/`state1Text`), wired `Player::useItem`, room `requiredItems` lock checks, movement courage drain with the 0-courage ending, and the `chocolate` command, fixed `textUI` header update order, and synced existing room files (0–14) to the new format.
+
 ### Mahian Tahmid (Dec 17, 2026, 9:16 PM)
 
 Completed Section 4 (Rooms 10–14): created `data/front-foyer.txt`, `data/main-hallway.txt`, `data/cedar-coat-closet.txt`, `data/chimney-living-room.txt`, and `data/basement-furnace.txt`.
