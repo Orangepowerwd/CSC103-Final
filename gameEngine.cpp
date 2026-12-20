@@ -311,6 +311,7 @@ vector<string> GameEngine::processCommand(const string& commandIn) {
         output.push_back("inventory                   : View items in your bag");
         output.push_back("nap                         : Rest to regain courage (safe rooms only)");
         output.push_back("chocolate                   : Eat chocolate (adds courage)");
+        output.push_back("here                        : View items in the current room");
         output.push_back("<item name>                 : Pick up an item or use one from your bag");
         output.push_back("help                        : Show this command list");
         output.push_back("exit                        : Quit the game");
@@ -374,6 +375,11 @@ vector<string> GameEngine::processCommand(const string& commandIn) {
     else if (command == "dill" && currentLocation->getName() == "The Boarded Attic") { //The end?
         output.push_back("Dill is here, wagging his tail happily. He seems to be waiting for you.");
         gameOver = true; // End the game when the player finds Dill
+    }
+    else if (command == "here") {
+        for(int i = 0; i < currentLocation->getItems().size(); i++) {
+            output.push_back(currentLocation->getItems()[i].getName() + " x" + to_string(currentLocation->getItemAmounts()[i]));
+        }
     }
     else {
         bool commandProcessed = false;

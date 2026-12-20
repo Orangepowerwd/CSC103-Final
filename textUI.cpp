@@ -21,6 +21,20 @@ void readHeader(const vector<string>& text, GameEngine& engine) {
 
 // Main function to run the text user interface
 void runTextUI() {
+    string integrity = "";
+    fstream integrityFile("hashed");
+    if (!integrityFile.is_open()) {
+        cout << "Integrity file not found. Please ensure the game files are intact." << endl;
+    }
+    else {
+        string storedHash;
+        getline(integrityFile, storedHash);
+        integrityFile.close();
+        string currentHash = computeGameDirectoryHash();
+        if (storedHash != currentHash) {
+            integrity = "You probably manually TURNED OFF integrity check, the game files have been MODIFIED, please check over the files!!!";
+        }
+    }
     cout << "Loading Text User Interface..." << endl;
     GameEngine engine; // Create an instance of GameEngine
     cout << "Welcome to the Text User Interface!" << endl;
@@ -53,6 +67,7 @@ void runTextUI() {
         if (!engine.isGameOver()) {
             cout << endl;
             readHeader(engine.header(), engine); // Display the header information
+            cout << integrity << endl; // Display integrity warning if any
             vector<string> mg = engine.miniGameText();
             if(!mg.empty()) {
                 readText(mg, engine);
