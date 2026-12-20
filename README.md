@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 20, 2026, 2:17 AM)
+
+Removed the unused savepoint/checkpoint files (`savepoint.*`, `saveIntegrity.*`, `savepoint.txt`, `savehashed`) from the repository, `CMakeLists.txt`, and `integrity.cpp`, and refreshed `hashed`.
+
 ### Chen Zhi Lin (Dec 20, 2026, 2:15 AM)
 
 Added FNV-1a game integrity verification at startup (`integrity.cpp`/`h` and `hashed`), implemented the Black Cat riddle (with double-hashed answer and 1-in-5 early victory) and first-visit room dialogues, loaded 11 item ASCII art files via `data/items.txt` (`ENDASCII` + citations), added the `help` command and Room 19 `dill` victory ending, enabled the intro story (and fixed the `flashlight` typo), capped courage at `0`–`100` with nap resets on move, and added `nap` + `chocolate` to `Cedar Coat Closet`. Verified end-to-end across all 20 rooms.
