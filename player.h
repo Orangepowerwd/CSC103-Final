@@ -11,8 +11,8 @@ public:
     Player();
     string getName();
     void setName(string name);
-    void addItem(Item item, int amount);
-    bool useItem(const string& itemName, string& stateText);
+    void addItem(Item item, int amount); //Adds an item to the player's inventory, or increases the amount if it already exists
+    bool useItem(const string& itemName, string& stateText); //Uses an item from the player's inventory, changing its state and returning the appropriate state text
     int getSuspicion();
     void setSuspicion(int amount);
     int getScore();
@@ -23,10 +23,10 @@ public:
     vector<int> getInventoryAmounts();
 
 private:
-    int suspicion;
-    int score;
-    int courage;
-    string name;
+    int suspicion; //Watch your back
+    int score; //Mini games score
+    int courage; //Can we continue
+    string name; 
     vector<Item> inventory;
     vector<int> inventoryAmounts;
 };

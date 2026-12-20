@@ -10,6 +10,7 @@ void readText(const vector<string>& text, GameEngine& engine, double delayTime) 
     }
 }
 
+// Display the header information for the player and current location
 void readHeader(const vector<string>& text, GameEngine& engine) {
     cout << text[0] << endl;
     cout << text[1] << endl;
@@ -18,6 +19,7 @@ void readHeader(const vector<string>& text, GameEngine& engine) {
     cout << text[6] << endl;
 }
 
+// Main function to run the text user interface
 void runTextUI() {
     cout << "Loading Text User Interface..." << endl;
     GameEngine engine; // Create an instance of GameEngine
@@ -30,26 +32,31 @@ void runTextUI() {
     engine.delay(500.0); // Delay for 500 milliseconds
     cout << "Hello, " << engine.getPlayer().getName() << "! Let's start the game." << endl; 
     readText(engine.loadMaps(), engine); // Load maps for the game
+    readText(engine.loadItemAscii(), engine); // Load item ASCII art
     cout << endl;
     engine.delay(500.0); // Delay for 500 milliseconds
-    //readText(engine.readBeginningStory(), engine, 2.0); // Read the beginning story
+    readText(engine.readBeginningStory(), engine, 2.0); // Read the beginning story
     engine.delay(500.0); // Delay for 500 milliseconds
     cout << endl;
     engine.setCurrentLocation(0); // Set the current location to the first map
     readHeader(engine.header(), engine); // Display the header information
-    cout << engine.getLocationDescription() << endl;
+    readText(engine.getLocationDialogues(), engine);
     if(!engine.getLocationDescription().empty()) {
         engine.delay(500.0); // Delay for 500 milliseconds
     }
     string command;
-    while (!engine.isGameOver()) {
+    while (!engine.isGameOver()) { //Main game loop, runs until the game is over
         cout << "Enter a command: ";
         cin >> command;
         cout << endl;
-        readText(engine.processCommand(command), engine);
+        readText(engine.processCommand(command), engine); //Sends the command to the game engine and reads the output
         if (!engine.isGameOver()) {
             cout << endl;
             readHeader(engine.header(), engine); // Display the header information
+            vector<string> mg = engine.miniGameText();
+            if(!mg.empty()) {
+                readText(mg, engine);
+            }
         }
     }
     

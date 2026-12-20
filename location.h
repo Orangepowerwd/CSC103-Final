@@ -43,7 +43,12 @@ private:
     vector<vector<string>> itemDialogues; //what the player sees when they pick up an item
     vector<string> exits; //exits commands
     vector<int> exitLocations; //where the exits lead
-
+    //Store item information for loading items from file
+    string itemName; 
+    string itemDescription;
+    string state0Text;
+    string state1Text;
+    string itemDialogue;
 
 };
 

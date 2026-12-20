@@ -23,7 +23,7 @@ Location::Location(int id) {
     int requiredItemAmount;
     string requiredItemDialogue;
     mapFile >> requiredItem;
-    if(requiredItem != "none") {
+    if(requiredItem != "none") { //Read until ENDREQUIRED, if there is no required item, it will be "none"
         mapFile >> requiredItemAmount;
         mapFile.ignore(); // ignore the newline character after the integer
         getline(mapFile, requiredItemDialogue);
@@ -42,8 +42,8 @@ Location::Location(int id) {
         }
     }
 
-    mapFile >> nap;
-    mapFile >> minigame;
+    mapFile >> nap; //boolean for if the player can nap in this location
+    mapFile >> minigame; //minigame id, -1 for none
     mapFile.ignore(); // ignore the newline character after the integer
 
     //loads enter dialogues
@@ -53,14 +53,10 @@ Location::Location(int id) {
     }
 
     //loads items and their amounts and dialogues
-    string itemName;
+
     int itemAmount;
     bool canPickup;
     bool canUse;
-    string itemDescription;
-    string state0Text;
-    string state1Text;
-    string itemDialogue;
     mapFile >> itemName;
     if(itemName != "none") {
         mapFile >> itemAmount >> canPickup >> canUse;

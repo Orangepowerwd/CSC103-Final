@@ -1,7 +1,7 @@
 Cedar Coat Closet
 A cramped closet packed with heavy wool coats
 none
-0
+1
 -1
 The sharp scent of old cedar hits you as soon as you pull the closet door open.
 Rows of oversized coats hang in the shadows, looking uncomfortably like people standing shoulder to shoulder in the dark.
@@ -12,6 +12,12 @@ A cold iron key tagged Cellar
 You put the cellar key back in your pocket.
 You hold up the heavy iron key tagged "Cellar."
 You reach into the coat pocket and pull out a heavy iron key with a faded paper tag that reads "Cellar."
+ENDITEM
+chocolate 1 1 1
+A sweet chocolate bar
+You eat the chocolate bar. A wave of calm washes over you.
+You eat the chocolate bar. A wave of calm washes over you.
+You spot a forgotten chocolate bar tucked inside a coat pocket and take it.
 ENDITEM
 ENDITEMS
 east 11

@@ -1,0 +1,12 @@
+      __
+     /  \
+    / /\ \
+   | |  \ \
+   | |
+   | |
+   | |
+   | |
+  _|_|_
+  \___/
+ENDASCII
+Citation: Original ASCII art generated with assistance from Gemini (Antigravity); inspired by https://www.asciiart.eu/

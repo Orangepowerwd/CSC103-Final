@@ -9,6 +9,7 @@ You wedge the crowbar beneath the nailed planks and wrench them loose with a sha
 Soft moonlight pours through a dusty skylight onto a corner piled with old blankets and Dill scrambles out wide eyed and grabbing your sleeve in relief.
 The groaning floorboards fall completely silent around you.
 You survived the dare, uncovered Willie's secret, and finally found Dill.
+Now you may enter "Dill" to finish the game
 ENDDIALOGUE
 none
 south 18

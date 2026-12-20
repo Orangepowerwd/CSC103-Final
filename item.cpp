@@ -1,6 +1,7 @@
 #include "item.h"
 
 Item::Item(string itemname, string itemdescription, bool pickup, bool use, string s0Text, string s1Text) {
+    //Initialize the item with the provided parameters from reading files
     name = itemname;
     description = itemdescription;
     canPickup = pickup;

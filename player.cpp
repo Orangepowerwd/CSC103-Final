@@ -37,7 +37,13 @@ int Player::getCourage() {
 }
 
 void Player::setCourage(int amount) {
-    courage = amount;
+    if (amount < 0) {
+        courage = 0;
+    } else if (amount > 100) {
+        courage = 100;
+    } else {
+        courage = amount;
+    }
 }
 
 vector<Item> Player::getInventory() {
