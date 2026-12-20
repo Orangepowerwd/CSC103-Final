@@ -2,6 +2,10 @@
 
 ## Updates History
 
+### Chen Zhi Lin (Dec 20, 2026, 2:30 AM)
+
+Added the `here` command in `gameEngine.cpp` and supporting output in `textUI`, fixed a comment typo in `main.cpp`, and refreshed `hashed`.
+
 ### Chen Zhi Lin (Dec 20, 2026, 2:17 AM)
 
 Removed the unused savepoint/checkpoint files (`savepoint.*`, `saveIntegrity.*`, `savepoint.txt`, `savehashed`) from the repository, `CMakeLists.txt`, and `integrity.cpp`, and refreshed `hashed`.
