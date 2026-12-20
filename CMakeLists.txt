@@ -22,7 +22,5 @@ add_executable(main
     textUI.cpp
     integrity.cpp
     item.cpp
-    saveIntegrity.cpp
-    savepoint.cpp
 )
 target_link_libraries(main PRIVATE raylib)

@@ -49,8 +49,6 @@ string computeGameDirectoryHash(const string& rootDir) {
         "location.cpp", "location.h",
         "main.cpp",
         "player.cpp", "player.h",
-        "saveIntegrity.cpp", "saveIntegrity.h",
-        "savepoint.cpp", "savepoint.h",
         "textUI.cpp", "textUI.h",
         "data/Maps.txt",
         "data/beginning_story.txt",
