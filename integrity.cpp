@@ -36,7 +36,16 @@ string readFileBytes(const string& filePath) {
     stringstream buffer;
     buffer << file.rdbuf();
     file.close();
-    return buffer.str();
+    string raw = buffer.str();
+    // Normalize CRLF -> LF so Windows and macOS/Linux always produce the same hash
+    string normalized = "";
+    normalized.reserve(raw.size());
+    for (int i = 0; i < (int)raw.size(); i++) {
+        if (raw[i] != '\r') {
+            normalized += raw[i];
+        }
+    }
+    return normalized;
 }
 
 // Computes the hash of the entire game directory by hashing all source files and their contents.
@@ -50,13 +59,13 @@ string computeGameDirectoryHash(const string& rootDir) {
         "main.cpp",
         "player.cpp", "player.h",
         "textUI.cpp", "textUI.h",
-        "data/Maps.txt",
+        "data/maps.txt",
         "data/beginning_story.txt",
         "data/structure.txt"
     };
 
-    // Read room filenames dynamically from data/Maps.txt
-    ifstream maps(rootDir + "/data/Maps.txt");
+    // Read room filenames dynamically from data/maps.txt
+    ifstream maps(rootDir + "/data/maps.txt");
     if (maps.is_open()) {
         int mapID;
         string filename;
